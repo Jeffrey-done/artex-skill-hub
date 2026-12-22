@@ -1,0 +1,42 @@
+﻿name: validate-skills
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SKILL.md frontmatter and directory names
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          root = "skills"
+          errors = []
+          for name in sorted(os.listdir(root)):
+              d = os.path.join(root, name)
+              md = os.path.join(d, "SKILL.md")
+              if not os.path.isdir(d):
+                  continue
+              if not os.path.isfile(md):
+                  errors.append(f"{name}: missing SKILL.md")
+                  continue
+              text = open(md, encoding="utf-8").read()
+              m = re.match(r"^---\s*\n(.*?)\n---\s*\n", text, re.S)
+              if not m:
+                  errors.append(f"{name}: missing YAML frontmatter")
+                  continue
+              fm = m.group(1)
+              nm = re.search(r"^name:\s*(.+)$", fm, re.M)
+              ds = re.search(r"^description:\s*(.+)$", fm, re.M)
+              if not nm or nm.group(1).strip().strip('"\'') != name:
+                  errors.append(f"{name}: frontmatter name must equal directory name")
+              if not ds or not ds.group(1).strip():
+                  errors.append(f"{name}: missing description")
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print(f"validated {len(os.listdir(root))} skills")
+          PY
