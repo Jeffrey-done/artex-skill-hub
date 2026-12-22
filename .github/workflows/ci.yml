@@ -40,3 +40,5 @@ jobs:
               sys.exit(1)
           print(f"validated {len(os.listdir(root))} skills")
           PY
+      - name: Validate manifest hashes and license fields
+        run: python3 scripts/validate_hub.py
