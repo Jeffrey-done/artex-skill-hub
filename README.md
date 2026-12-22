@@ -16,7 +16,7 @@ skills.json             技能清单（id / name / description / path / files）
 
 1. 登录 ARTEX → **系统 → 技能库**。
 2. 在「从 GitHub 拉取技能」填写：
-   - 仓库：`your-account/artex-skill-hub`
+   - 仓库：`Jeffrey-done/artex-skill-hub`
    - 分支：`main`（留空 = 默认分支）
    - 子目录：`skills`
    - Token：私有仓库或触发 GitHub 限流时填写，公开仓库通常留空
@@ -31,7 +31,7 @@ cd artex-skill-hub
 git init -b main
 git add .
 git commit -m "Initialize ARTEX skill hub"
-git remote add origin https://github.com/<your-account>/artex-skill-hub.git
+git remote add origin https://github.com/Jeffrey-done/artex-skill-hub.git
 git push -u origin main
 ```
 
