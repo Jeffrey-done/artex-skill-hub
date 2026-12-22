@@ -1,5 +1,5 @@
 ---
-name: 17-mobile-security
+name: mobile-security
 description: Android and iOS application security testing — static and dynamic analysis, APK/IPA inspection, OWASP MASVS/MASTG verification, secure-storage and transport review, and mobile malware triage for security assessments
 version: 3.1.0
 author: Masriyan

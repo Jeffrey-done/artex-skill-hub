@@ -1,5 +1,5 @@
 ---
-name: 09-web-security
+name: web-security
 description: OWASP Top 10 testing, injection vulnerability detection, API security assessment, authentication testing, and web vulnerability reporting for security assessments
 version: 3.1.0
 author: Masriyan

@@ -1,5 +1,5 @@
 ---
-name: 08-network-security
+name: network-security
 description: Network traffic analysis, PCAP parsing, IDS/IPS rule creation, firewall configuration auditing, and network anomaly detection
 version: 3.1.0
 author: Masriyan

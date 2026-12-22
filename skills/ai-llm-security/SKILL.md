@@ -1,5 +1,5 @@
 ---
-name: 16-ai-llm-security
+name: ai-llm-security
 description: LLM and AI application security testing — prompt injection, jailbreak resistance, OWASP LLM Top 10 (2025), RAG and agent/tool-use security, model supply chain, and AI red teaming for security assessments
 version: 3.1.0
 author: Masriyan

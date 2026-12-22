@@ -1,5 +1,5 @@
 ---
-name: 10-cloud-security
+name: cloud-security
 description: AWS/Azure/GCP security auditing, container and Kubernetes hardening, Infrastructure as Code scanning, and cloud compliance assessment
 version: 3.1.0
 author: Masriyan

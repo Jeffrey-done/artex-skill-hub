@@ -1,5 +1,5 @@
 ---
-name: 04-reverse-engineering
+name: reverse-engineering
 description: Binary analysis, assembly interpretation, disassembly, decompilation, firmware RE, and protocol reverse engineering
 version: 3.1.0
 author: Masriyan

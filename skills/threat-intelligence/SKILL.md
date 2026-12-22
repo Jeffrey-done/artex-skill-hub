@@ -1,5 +1,5 @@
 ---
-name: 21-threat-intelligence
+name: threat-intelligence
 description: Cyber threat intelligence production — the intelligence cycle, IOC extraction/normalization/enrichment, STIX/TAXII and MISP, structured analytic models (Diamond, Kill Chain, ATT&CK), source scoring, actor/campaign tracking, and finished intelligence reporting
 version: 3.1.0
 author: Masriyan

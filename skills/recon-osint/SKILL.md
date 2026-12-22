@@ -1,5 +1,5 @@
 ---
-name: 01-recon-osint
+name: recon-osint
 description: Passive and active reconnaissance, subdomain enumeration, DNS analysis, technology fingerprinting, and OSINT data correlation for security assessments
 version: 3.1.0
 author: Masriyan
