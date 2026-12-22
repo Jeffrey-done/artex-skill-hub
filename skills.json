@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "name": "ARTEX Skill Hub",
   "updated_at": "2026-12-23",
   "skills": [
@@ -7,161 +7,230 @@
       "id": "ad-attacks",
       "name": "ad-attacks",
       "description": "Active Directory attack reference — BloodHound Cypher queries, Kerberos attack decision tree, ACE/ACL abuse, ADCS ESC1-8, and AD misconfig checklist",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/ad-attacks",
+      "sha256": "deaa90c39da40b692a20e2169d81dced15d2a3e772cdb5165e89227cf26efbbd",
       "files": 1
     },
     {
       "id": "ad-methodology",
       "name": "ad-methodology",
       "description": ">",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/ad-methodology",
+      "sha256": "4d50aea5a4f0053a038f23584057dcd592767de7fee44f6b47b699d09643c949",
       "files": 1
     },
     {
       "id": "ai-llm-agent-security",
       "name": "ai-llm-agent-security",
       "description": "当目标为 LLM 应用/Chatbot/智能客服/AI 助手/Copilot/Agent/RAG 知识库/多模态模型，或发现用户输入进入大模型提示、工具调用、知识库检索、对话记忆、文件解析，或需要测试提示词注入/越狱逃逸/System Prompt 泄露/训练数据与敏感信息泄露/RAG 检索污染/Agent 记忆污染/工具滥用与命令执行/SSRF/沙箱逃逸时调用。负责 OWASP LLM Top 10 (2025) 全域深度挖掘与对抗。",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/ai-llm-agent-security",
+      "sha256": "b78c98b1404422b9331c1e86197ea6880cb32ffa2b22595f4487b188ef12f3a7",
       "files": 1
     },
     {
       "id": "ai-llm-security",
       "name": "ai-llm-security",
       "description": "LLM and AI application security testing — prompt injection, jailbreak resistance, OWASP LLM Top 10 (2025), RAG and agent/tool-use security, model supply chain, and AI red teaming for security assessments",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/ai-llm-security",
+      "sha256": "ff1f9e9be7667fd760550441b4fa77919539c33338e1feaa948d9d97fbdac9a8",
       "files": 4
     },
     {
       "id": "ai-security-prompt",
       "name": "ai-security-prompt",
       "description": "提示词注入与上下文安全测试专家。覆盖6大攻击类别（指令覆盖、语义框架注入、对话历史操纵、编码隐写、多轮升级、格式语言绕过）、间接注入载体、系统提示词提取、推理泄露、越狱检测。自包含载荷库。含中英双语检查清单和自动化脚本支持。",
+      "version": "1.0.0",
+      "license": "unreviewed",
       "path": "skills/ai-security-prompt",
+      "sha256": "5db0a8f03af9c9d576f88278e5fd0d4b47a33be4e073ccfec66d4a2a6a59e821",
       "files": 3
     },
     {
       "id": "api-recon",
       "name": "api-recon",
       "description": "收集网站API接口时调用该skill。",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/api-recon",
+      "sha256": "f49b3168635148a0168df8af9c99e5b2ce06aa5ef7c1714706b6e8eae3d63b61",
       "files": 11
     },
     {
       "id": "bug-bounty-report-writer",
       "name": "bug-bounty-report-writer",
       "description": "Writes professional bug bounty reports for HackerOne, Bugcrowd, and Intigriti with CVSS 4.0 scoring, business impact, working exploits, and remediation. Runs 5-check Pre-Report Verification first: hallucination detection, AI writing patterns, PoC reproducibility, duplicate detection, and impact plausibility. Use when user describes a vulnerability, shares HTTP logs, HAR files, recon output, or screenshots; says 'write a bug report', 'format my finding', 'draft a vuln report', 'is this valid', 'rate my vulnerability', 'verify my report', or any variant. Trigger for partial or messy input — raw notes, one-liners, or full writeups all work. Do not wait for perfect input.",
+      "version": "unversioned",
+      "license": "MIT",
       "path": "skills/bug-bounty-report-writer",
+      "sha256": "2d7daee5f5a52892ee12de096ac81e6a6cb65632c4624d809f6efa847693a4ab",
       "files": 6
     },
     {
       "id": "cloud-security",
       "name": "cloud-security",
       "description": "AWS/Azure/GCP security auditing, container and Kubernetes hardening, Infrastructure as Code scanning, and cloud compliance assessment",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/cloud-security",
+      "sha256": "a4bec215e15e2ade2c7fef7f767dafbd1db2089c3668b3f451ce990033f0f03d",
       "files": 4
     },
     {
       "id": "command-doctrine",
       "name": "command-doctrine",
       "description": "指挥思路与任务派发契约。融合 Full-Chain-Sentinel-System 的工程模式核心：指挥官只调度不执行，每条任务必须自包含（目标/方法/产出/验收），按指挥思路（RCE 优先 / Web 打点 / 信息收集 / 扩大战果）排序，用看板而非记忆管理并行 agent。命中「怎么安排」「多个目标一起打」「该派什么任务」时调用。",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/command-doctrine",
+      "sha256": "e444e32f8b441334c97dae13328f42b0555ffa4fc4725c16dbab8125f21c3a03",
       "files": 1
     },
     {
       "id": "exploit-chain",
       "name": "exploit-chain",
       "description": "已知漏洞确认后的完整利用链路由。从「能访问」推到「拿到影响面」：未授权读取 → 凭据/配置提取 → RCE / SSRF→内网 / 反序列化 / 上传落地 → 提权 → 横向 → 数据外取。命中即查表，按 sink 类型选载荷，不重新发明流程。",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/exploit-chain",
+      "sha256": "7831673a2926feef68677545095d6094c7ed0e8e105c47e58ec5f79cff1b2595",
       "files": 1
     },
     {
       "id": "malware-analysis",
       "name": "malware-analysis",
       "description": "Static and dynamic malware analysis, YARA rule generation, sandbox configuration, behavioral profiling, and malware family classification",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/malware-analysis",
+      "sha256": "5367333b63c85410e02a54257f3cf48d533bf23605d1f50ea0e0570f55d050b0",
       "files": 4
     },
     {
       "id": "malware-report-writer",
       "name": "malware-report-writer",
       "description": "Create professional malware analysis reports for enterprise security teams and incident response. Use when you need to write, structure, or improve a malware analysis report, produce executive summaries, author YARA rules, or format IOCs and detection rules for professional delivery.",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/malware-report-writer",
+      "sha256": "268f025120cc760abc9e3743516e4ae31ebb6f16ef537aab41be5b26a7081091",
       "files": 3
     },
     {
       "id": "mobile-security",
       "name": "mobile-security",
       "description": "Android and iOS application security testing — static and dynamic analysis, APK/IPA inspection, OWASP MASVS/MASTG verification, secure-storage and transport review, and mobile malware triage for security assessments",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/mobile-security",
+      "sha256": "8c91ebb8f944b4cf64935c464b1cf07d80542b7c7cf1e523b2404121848e52d2",
       "files": 3
     },
     {
       "id": "network-security",
       "name": "network-security",
       "description": "Network traffic analysis, PCAP parsing, IDS/IPS rule creation, firewall configuration auditing, and network anomaly detection",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/network-security",
+      "sha256": "73ba43ce47c64a86d7748c7c13dcb28c5ea84599d99efac9d30505770e48137d",
       "files": 3
     },
     {
       "id": "playwright-cli",
       "name": "playwright-cli",
       "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/playwright-cli",
+      "sha256": "29c0b669a524d42b51934d7db9144c1c07a566d0549ae6fb6ccd810e5a3cf61b",
       "files": 10
     },
     {
       "id": "recon-osint",
       "name": "recon-osint",
       "description": "Passive and active reconnaissance, subdomain enumeration, DNS analysis, technology fingerprinting, and OSINT data correlation for security assessments",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/recon-osint",
+      "sha256": "7b580e3090ad513b74fb5e39b77e2da5da8a4328914c9e69f4b464e0ceaeaa42",
       "files": 6
     },
     {
       "id": "reverse-engineering",
       "name": "reverse-engineering",
       "description": "Binary analysis, assembly interpretation, disassembly, decompilation, firmware RE, and protocol reverse engineering",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/reverse-engineering",
+      "sha256": "c27c314d5398a7e50940c3c76d4052d5c2f90b658980f671ca3e6adaf3167ab4",
       "files": 3
     },
     {
       "id": "scopesentry",
       "name": "scopesentry",
       "description": "通过 ScopeSentry MCP 管理安全扫描平台（项目、任务、模板、资产、节点）。在用户提到 ScopeSentry、MCP、API Key、扫描任务、资产查询时使用。",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/scopesentry",
+      "sha256": "45a5de77553c660be28c24ca0568c6c320fafe9582654ffa5dad3a3e71cd0652",
       "files": 1
     },
     {
       "id": "supply-chain-security",
       "name": "supply-chain-security",
       "description": "Software supply chain security — SBOM generation and analysis, dependency confusion and typosquatting detection, malicious package indicators, CI/CD pipeline hardening, and artifact provenance/signing (SLSA, Sigstore)",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/supply-chain-security",
+      "sha256": "f520e83101b953fdce1a28ba8eb320b60cff99dcfc1ab677fe0c2f88ffacb973",
       "files": 3
     },
     {
       "id": "threat-intelligence",
       "name": "threat-intelligence",
       "description": "Cyber threat intelligence production — the intelligence cycle, IOC extraction/normalization/enrichment, STIX/TAXII and MISP, structured analytic models (Diamond, Kill Chain, ATT&CK), source scoring, actor/campaign tracking, and finished intelligence reporting",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/threat-intelligence",
+      "sha256": "8055f23836304c2f3751a5702bf4beff2daf27c373e92bc8746fe31d9c924c32",
       "files": 3
     },
     {
       "id": "vulnerability-scanner",
       "name": "vulnerability-scanner",
       "description": "Dependency auditing, CVE detection, configuration security review, CVSS scoring, and prioritized vulnerability reporting",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/vulnerability-scanner",
+      "sha256": "f2f3ddff8c7afcb970b547fee60e5226f1085473a17be82d7c5aa93ea5e8473c",
       "files": 5
     },
     {
       "id": "waf-bypass",
       "name": "waf-bypass",
       "description": "拦截识别与绕过。命中 403/406/418/429/503/连接重置、Cloudflare 挑战页、Access Denied、验证码、拦截文案时调用：先判拦截类型与厂商，再按矩阵逐条变形（每条只改一个变量），连续失败则换入口/协议/层/载体。含 Cloudflare、Akamai、ModSecurity、阿里云/腾讯/安全狗的对应手法。",
+      "version": "unversioned",
+      "license": "unreviewed",
       "path": "skills/waf-bypass",
+      "sha256": "882b809fa300b6c1d02059be46a500bc6fa73b9b5d5616853d16ee768b376ed5",
       "files": 1
     },
     {
       "id": "web-security",
       "name": "web-security",
       "description": "OWASP Top 10 testing, injection vulnerability detection, API security assessment, authentication testing, and web vulnerability reporting for security assessments",
+      "version": "3.1.0",
+      "license": "unreviewed",
       "path": "skills/web-security",
+      "sha256": "503bf9bea859382873add2dad4b0bab981784e181b905970f8d5a171e14b4752",
       "files": 4
     }
   ]
